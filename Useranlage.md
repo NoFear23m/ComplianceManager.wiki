@@ -1,0 +1,3 @@
+Ein Benutzer welcher bereits in der Datenbank angelegt ist (der ERSTE Benutzer welches das Programm verwendet wird automatisch mit Adminrechten in der Datenbank angelegt) und erhöhte Rechte besitzt kann einen Benutzer anlegen. Als Benutzername muss der Windows Benutzername angegeben werden mit welchem der Benutzer in der Domäne angemeldet ist.
+
+Danach kann Sie dieser User anmelden. Fragen Sie Ihren Serviceleiter.
