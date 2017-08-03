@@ -1,4 +1,4 @@
-Willkommen bei WIKI des ReklamationsManagers
+# Willkommen bei WIKI des ReklamationsManagers
 
-* Useranlage
-* Was kann ich mit Adminrechten?
+### * [Useranlage](https://github.com/NoFear23m/ComplianceManager/wiki/Useranlage)
+### * Was kann ich mit Adminrechten?
